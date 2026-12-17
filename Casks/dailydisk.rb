@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "dailydisk" do
-  version "0.2.11,26"
-  sha256 "8bcaa430f01a077d9909fab7617795d5a3e43322e2c07ffd8e4ddb54221da862"
+  version "0.2.12,27"
+  sha256 "2dcc1ee063967ab578e40e5ac767b2415807351bf7506ca9cdf7ffd1b3e02d42"
 
   url "https://github.com/Nu1sance/DailyDisk/releases/download/v#{version.csv.first}/DailyDisk-#{version.csv.first}-#{version.csv.second}-arm64.zip"
   name "DailyDisk"
