@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "dailydisk" do
-  version "0.2.12,27"
-  sha256 "2dcc1ee063967ab578e40e5ac767b2415807351bf7506ca9cdf7ffd1b3e02d42"
+  version "0.2.13,28"
+  sha256 "72f135f06f7922c8c584a7c04e4a1a49a5fcff9dfa2538c00a087b82940d13ae"
 
   url "https://github.com/Nu1sance/DailyDisk/releases/download/v#{version.csv.first}/DailyDisk-#{version.csv.first}-#{version.csv.second}-arm64.zip"
   name "DailyDisk"
@@ -36,7 +36,8 @@ cask "dailydisk" do
 
   caveats <<~EOS
     Before replacing or removing an existing app, pause for manual replacement
-    in DailyDisk Settings > General > Advanced, then quit DailyDisk.
+    in DailyDisk Settings > Diagnostics > Advanced, then quit DailyDisk.
+    In 0.2.12 and earlier, use Settings > General > Advanced.
     After replacement, open DailyDisk and choose Resume to restore daily checks.
     First installation needs no preparation. Uninstall keeps your local history.
     Use --appdir="$HOME/Applications" if /Applications is not writable.
